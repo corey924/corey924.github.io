@@ -2,26 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>沖繩 on Corey 種子的資訊生活筆記</title>
-    <link>http://localhost:1313/tags/%E6%B2%96%E7%B9%A9/</link>
+    <link>https://coreynote.life/tags/%E6%B2%96%E7%B9%A9/</link>
     <description>Recent content in 沖繩 on Corey 種子的資訊生活筆記</description>
     <generator>Hugo</generator>
     <language>zh-TW</language>
     <copyright>Copyright © 2022-2026 Corey Ko. All Rights Reserved.
 </copyright>
-    <lastBuildDate>Mon, 26 Jan 2026 15:27:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/%E6%B2%96%E7%B9%A9/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 26 Jan 2026 15:27:00 +0800</lastBuildDate><atom:link href="https://coreynote.life/tags/%E6%B2%96%E7%B9%A9/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>日本沖繩水陸兩棲團 2025</title>
-      <link>http://localhost:1313/posts/2026/01/okinawa-amphibious-trip-2025/</link>
+      <link>https://coreynote.life/posts/2026/01/okinawa-amphibious-trip-2025/</link>
       <pubDate>Mon, 26 Jan 2026 15:27:00 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2026/01/okinawa-amphibious-trip-2025/</guid>
-      <description><![CDATA[<!-- 草稿待補：四個主要景點的個人感受與導覽印象、部分餐廳店名及餐點口味、三間住宿的實際優缺點。已確認的經歷先寫入正文，不代填尚未補充的評價。
-圖片已改選風景、動物、餐點或背影，避免清楚可辨識的正臉；封面為美麗海水族館的鯨鯊與魚群，畫面無人像。
-圖片來源與隱私處理對照另存本機工作紀錄，不把人物身分、私人背景或相簿路徑放進文章。
--->
+      <guid>https://coreynote.life/posts/2026/01/okinawa-amphibious-trip-2025/</guid>
+      <description><![CDATA[<h2 id="前言" data-numberify>前言<a class="anchor ms-1" href="#前言"></a></h2>
+<p>　　這次先去水族館看魚游，隔天換自己下水，後面還去走森林和鐘乳石洞，所以這團就叫「水陸兩棲團」。</p>
+<p><picture><img class="img-fluid " alt="盒裝沖繩飯糰" src="https://coreynote.life/images/posts/okinawa-amphibious-trip-2025/01.jpg?v=caa84ca6f388b2b9008cd06b0b231711" loading="lazy" width="2576" height="3864" />
+</picture>
 
-<h2 id="前言" data-numberify>前言<a class="anchor ms-1" href="#前言"></a></h2>
-<p>　　這次先去水族館看魚游，隔天換自己下水，後面還去走森林和鐘乳石洞，所以這團就叫「水陸兩棲團」。</p>]]></description>
-    <enclosure url="http://localhost:1313/images/posts/okinawa-amphibious-trip-2025/cover-churaumi.jpg" length="8925079" type="image/.jpg" />
+<br>
+↑ 抵達沖繩先吃點東西，在機場的 <a href="https://maps.app.goo.gl/TnNKVq4gBpFb5sxe8" target="_blank" rel="noopener noreferrer">ポーたま<i class="fas fa-external-link-square-alt ms-1"></i></a> 買了好幾種口味的沖繩飯糰</p>]]></description>
+    <enclosure url="https://coreynote.life/images/posts/okinawa-amphibious-trip-2025/cover-churaumi.jpg" length="8925079" type="image/.jpg" />
     </item>
     
   </channel>
