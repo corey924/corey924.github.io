@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://coreynote.life/</loc>
-    <lastmod>2026-12-04T16:28:54+08:00</lastmod>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -23,12 +23,37 @@
     <priority>0.5</priority>
   </url><url>
     <loc>https://coreynote.life/categories/%E6%97%85%E8%A1%8C/</loc>
-    <lastmod>2026-12-04T15:17:20+08:00</lastmod>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://coreynote.life/tags/%E6%95%B8%E4%BD%8D%E9%81%8A%E7%89%A7/</loc>
     <lastmod>2026-12-04T15:02:04+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://coreynote.life/tags/%E6%8C%89%E6%91%A9/</loc>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://coreynote.life/posts/2026/08/da-nang-2026/</loc>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://coreynote.life/tags/%E5%B3%B4%E6%B8%AF/</loc>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://coreynote.life/tags/%E8%B6%8A%E5%8D%97/</loc>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://coreynote.life/tags/%E6%9C%83%E5%AE%89/</loc>
+    <lastmod>2026-12-05T18:33:01+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -438,7 +463,7 @@
     <priority>0.5</priority>
   </url><url>
     <loc>https://coreynote.life/about/</loc>
-    <lastmod>2026-12-04T16:28:54+08:00</lastmod>
+    <lastmod>2026-12-05T18:32:48+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
